@@ -517,7 +517,7 @@
   <div class="container">
     <h2 class="section-title">Заявка</h2>
 
-    <form class="form" id="leadForm" action="send.php" method="POST">
+    <form class="form" id="leadForm" action="#" method="GET">
       <div class="form__grid">
         <label class="field">
           <span class="field__label">Имя</span>
@@ -590,10 +590,19 @@
           </select>
         </label>
 
-        <button class="btn btn--primary form__btn" type="submit">
-          Отправить
-        </button>
+        <div class="form-demo-actions" aria-label="Контакты для связи">
+          <a class="btn btn--primary form__btn" href="https://t.me/lazzeron" target="_blank" rel="noopener">
+            Написать в Telegram
+          </a>
+          <a class="btn btn--ghost form__btn" href="tel:+79104658823">
+            Позвонить
+          </a>
+        </div>
       </div>
+
+      <p class="form-demo-note">
+        На витринной версии сайта GitHub Pages форма не отправляется. Для расчета заказа свяжитесь с нами по телефону или в Telegram.
+      </p>
 
       <p class="privacy-note">
         Оставляя заявку, вы соглашаетесь с

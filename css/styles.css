@@ -862,6 +862,20 @@ section#form{
   color: #000;
   text-align: left;
 }
+.form-demo-actions{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.form-demo-actions .form__btn{
+  margin: 0;
+}
+.form-demo-note{
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #333;
+}
 .privacy-link{
   background:none;
   border:none;
