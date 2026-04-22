@@ -1,0 +1,337 @@
+:root {
+  --privacy-bg: #eef6fb;
+  --privacy-bg-2: #f8fafc;
+  --privacy-card: #ffffff;
+  --privacy-text: #1f2937;
+  --privacy-muted: #5f6b7a;
+  --privacy-line: rgba(31, 41, 55, 0.1);
+  --privacy-accent: #00bfff;
+  --privacy-accent-dark: #1e90ff;
+  --privacy-shadow: 0 24px 70px rgba(17, 24, 39, 0.12);
+  --privacy-radius: 28px;
+  --privacy-radius-sm: 18px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--privacy-text);
+  background:
+    radial-gradient(circle at top left, rgba(0, 191, 255, 0.18), transparent 36%),
+    radial-gradient(circle at top right, rgba(30, 144, 255, 0.12), transparent 34%),
+    linear-gradient(180deg, var(--privacy-bg) 0%, var(--privacy-bg-2) 100%);
+}
+
+a {
+  color: var(--privacy-accent-dark);
+}
+
+.privacy-page {
+  padding: 56px 0;
+}
+
+.privacy-page__container {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.privacy-page__card {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 48px;
+  background: var(--privacy-card);
+  border: 1px solid var(--privacy-line);
+  border-radius: var(--privacy-radius);
+  box-shadow: var(--privacy-shadow);
+}
+
+.privacy-page__eyebrow {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--privacy-accent-dark);
+}
+
+.privacy-page__title {
+  margin: 0;
+  font-size: clamp(30px, 5vw, 52px);
+  line-height: 1.08;
+  font-weight: 800;
+  color: var(--privacy-text);
+}
+
+.privacy-page__lead {
+  width: min(100%, 760px);
+  margin: 18px 0 0;
+  font-size: clamp(17px, 2.2vw, 20px);
+  line-height: 1.65;
+  color: var(--privacy-muted);
+}
+
+.privacy-page__actions {
+  margin-top: 24px;
+  margin-bottom: 34px;
+}
+
+.privacy-page__btn {
+  min-height: 52px;
+  padding: 0 24px;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.2;
+  font-weight: 700;
+  text-decoration: none;
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--privacy-accent) 0%, var(--privacy-accent-dark) 100%);
+  box-shadow: 0 14px 32px rgba(30, 144, 255, 0.22);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.privacy-page__btn:hover {
+  transform: translateY(-1px);
+}
+
+.privacy-doc {
+  color: var(--privacy-text);
+}
+
+.privacy-doc__section + .privacy-doc__section {
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid var(--privacy-line);
+}
+
+.privacy-doc__section h2 {
+  margin: 0 0 16px;
+  font-size: 24px;
+  line-height: 1.25;
+  font-weight: 800;
+}
+
+.privacy-doc__section p {
+  margin: 0 0 14px;
+  font-size: 16px;
+  line-height: 1.72;
+  color: var(--privacy-text);
+}
+
+.privacy-doc__section ul {
+  margin: 0 0 14px 20px;
+  padding: 0;
+}
+
+.privacy-doc__section li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  line-height: 1.72;
+}
+
+.privacy-doc__table {
+  border: 1px solid var(--privacy-line);
+  border-radius: var(--privacy-radius-sm);
+  overflow: hidden;
+  background: rgba(0, 191, 255, 0.04);
+}
+
+.privacy-doc__row + .privacy-doc__row {
+  border-top: 1px solid var(--privacy-line);
+}
+
+.privacy-doc__cell {
+  padding: 16px 18px;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.privacy-doc__cell--head {
+  font-weight: 700;
+  color: var(--privacy-text);
+  background: rgba(0, 191, 255, 0.06);
+}
+
+@media (max-width: 1200px) {
+  .privacy-page {
+    padding: 48px 0;
+  }
+
+  .privacy-page__card {
+    max-width: 940px;
+    padding: 42px;
+  }
+}
+
+@media (max-width: 992px) {
+  .privacy-page__card {
+    padding: 38px 32px;
+  }
+
+  .privacy-doc__section h2 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 768px) {
+  .privacy-page {
+    padding: 36px 0;
+  }
+
+  .privacy-page__container {
+    width: calc(100% - 24px);
+  }
+
+  .privacy-page__card {
+    padding: 30px 22px;
+    border-radius: 24px;
+  }
+
+  .privacy-page__lead {
+    margin-top: 16px;
+  }
+
+  .privacy-page__actions {
+    margin-top: 22px;
+    margin-bottom: 26px;
+  }
+
+  .privacy-page__btn {
+    width: 100%;
+    min-height: 50px;
+  }
+
+  .privacy-doc__section + .privacy-doc__section {
+    margin-top: 24px;
+    padding-top: 24px;
+  }
+
+  .privacy-doc__section h2 {
+    font-size: 20px;
+    margin-bottom: 14px;
+  }
+
+  .privacy-doc__section p,
+  .privacy-doc__section li,
+  .privacy-doc__cell {
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  .privacy-doc__cell {
+    padding: 14px 14px;
+  }
+}
+
+@media (max-width: 520px) {
+  .privacy-page {
+    padding: 24px 0;
+  }
+
+  .privacy-page__container {
+    width: calc(100% - 20px);
+  }
+
+  .privacy-page__card {
+    padding: 24px 16px;
+    border-radius: 20px;
+  }
+
+  .privacy-page__eyebrow {
+    font-size: 12px;
+  }
+
+  .privacy-page__title {
+    font-size: 28px;
+    line-height: 1.1;
+  }
+
+  .privacy-page__lead {
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  .privacy-page__btn {
+    min-height: 48px;
+    font-size: 15px;
+    border-radius: 14px;
+  }
+
+  .privacy-doc__section h2 {
+    font-size: 18px;
+  }
+
+  .privacy-doc__section p,
+  .privacy-doc__section li,
+  .privacy-doc__cell {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .privacy-doc__table {
+    border-radius: 16px;
+  }
+}
+
+@media (max-width: 375px) {
+  .privacy-page__container {
+    width: calc(100% - 16px);
+  }
+
+  .privacy-page__card {
+    padding: 22px 14px;
+  }
+
+  .privacy-page__title {
+    font-size: 26px;
+  }
+
+  .privacy-page__lead {
+    font-size: 15px;
+  }
+
+  .privacy-doc__section h2 {
+    font-size: 17px;
+  }
+
+  .privacy-doc__section ul {
+    margin-left: 18px;
+  }
+}
+
+@media (max-width: 320px) {
+  .privacy-page__card {
+    padding: 20px 12px;
+  }
+
+  .privacy-page__title {
+    font-size: 24px;
+  }
+
+  .privacy-page__btn {
+    min-height: 46px;
+    font-size: 14px;
+  }
+
+  .privacy-doc__section p,
+  .privacy-doc__section li,
+  .privacy-doc__cell {
+    font-size: 13px;
+  }
+}

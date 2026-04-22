@@ -1,0 +1,3 @@
+<?php
+define('BOT_TOKEN', '8660995482:AAHSSnCXok7m16FtXSpz5yhaf89zVt1Pt4Q');
+define('CHAT_ID', '6997079317');
